@@ -43,7 +43,3 @@ All random numbers use `np.random.default_rng(seed)` with fixed seeds (2026 to 2
 ## AI use
 
 The Python code was written with help from Claude (Anthropic). We ran the code ourselves in Google Colab and checked the results.
-
-## Authors
-
-Group: *(add names here)*
