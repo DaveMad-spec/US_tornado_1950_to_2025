@@ -26,7 +26,7 @@ The two tables used by the notebook are included in this repository. They were b
 | `MC Project _Tornado.ipynb` | All the code: analysis, simulations and results |
 | `Requirements.txt` | Python packages |
 | `Tornado_Report.docx` | Final report |
-| `Tornado_Presentation.pptx` | Presentation slides |
+| `Tornado_Presentation.pdf` | Presentation slides |
 | `state_month_counts.csv` | Data table (see above) |
 | `tornado_events_final.csv` | Data table (see above) |
 
